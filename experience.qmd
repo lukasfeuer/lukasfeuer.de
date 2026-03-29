@@ -1,0 +1,128 @@
+---
+#title: "Experience"
+---
+
+*** 
+
+# Continental
+
+Continental is a leading tire manufacturer and industry specialist that develops and produces sustainable, safe and convenient solutions for automotive manufacturers as well as industrial and end customers worldwide.
+
+### Specialist Analytics & Reporting
+
+Mar 2026 - present | Hannover
+
+- Dept.: **HR Services | HR Technology & Data Governance**
+- Reporting of key HR-KPIs
+- Analysis of HR-data
+- Process Automation
+
+### Team Lead - CRM, Data & Pricing DACH 
+
+Feb 2023 - Feb 2026 | Hannover
+
+- Dept.: **Vergölst GmbH & BestDrive by Continental**
+- Coordination and project management
+- Alignment of team activities & capacities with strategic goals of department
+- Unifying and coordination of pricing processes in the DACH region
+- Modernization & Automation of (data) flows and processes
+
+### CRM-Manager & Data Analyst
+
+Jun 2022 - Jan 2023 | Hannover
+
+- Dept.: **Vergölst GmbH & BestDrive by Continental**
+- Responsible for CRM and marketing analytics for the DACH countries
+- Analysis of customer data quality and development of methods for refinement
+- Selection of audiences for marketing activities
+- Measurement of marketing campaign success
+- Development of Power BI reports
+
+### Scholarship
+
+Oct 2020 - Mar 2021 | Hannover
+
+- Dept.: **Recruiting Center Germany | Special Operations**
+- Earned a scholarship for the execution of a self-initiated project
+- Management of a project for the development, implementation and evaluation of a instrument for measuring applicant reactions
+- Extensive statistical analysis in R and preparation of a master’s thesis
+
+### Working Student 
+
+Oct 2019 - Sep 2020 | Hannover
+
+- Dept.: **Taltent Management & Organizational Development(TMOD) | Executives Diagnostics**
+- Organization of the Development Center for Senior Executive Potentials
+- Research and evaluation of personnel selection processes
+- Statistical analysis of test data in R
+- Build an intranet community for HR diagnostics topics
+
+### Internship 
+
+Feb 2019 - Sep 2019 | Hannover
+
+- Dept.: **Recruiting Center Germany | Special Operations**
+- Planning and organization of trainings
+- Statistical analysis of various HR data in R
+- Scientific research on recruiting topics
+- Development of personnel selection tools
+
+<br>
+
+***
+
+# Omicom Media Group Germany (OMG)
+
+OMG is one of the world’s largest media agency networks. The company applies evidence and data-driven insights to drive performance and growth. I worked for the agencies annalect and bynd consulting with a focus on Media-Mix-Modeling.
+
+### Junior Consultant (bynd GmbH)
+
+May 2021 - May 2022 | Hamburg
+
+- Collection and processing of complex, heterogeneous data sets
+Statistical analysis of retrodictive effects and computation of predictive models
+- Development of apps and dashboards with R Shiny
+- Reporting with R-Markdown
+- Automation of analysis processes along the entire value chain
+- Communication of recommendations in direct exchange with customers
+
+### Working Student (annalect)
+
+Aug 2016 - Apr 2017 | Hamburg
+
+- Statistical modeling and time series analysis of marketing data in Eviews and Excel
+- Customization of statistical models and presentation in PowerPoint
+
+<br>
+
+***
+
+# University Medical Center Hamburg-Eppendorf (UKE)
+
+UKE is the teaching hospital of the University of Hamburg and the largest hospital in Hamburg.
+
+### Working Student
+
+Oct 2017 - Feb 2018 | Hamburg
+
+- Student assistant at the institute and the polyclinic for psychosomatic medicine and psychotherapy (research group ‘rare diseases’)
+- Scientific research
+- Literature and data management
+- Support of organizational processes
+
+### Research Intern
+
+Apr 2017 - Sep 2017 | Hamburg
+
+- Internship (20 weeks) at the institute and the polyclinic for psychosomatic medicine and psychotherapy
+- Qualitative analyses
+- Support in organizing and conducting an RCT study
+
+<br>
+
+***
+
+::: {.callout-tip}
+## Note
+For a purely chronologic CV, please see my [LinkedIn](https://www.linkedin.com/in/lukas-feuer-1abb6b19b) profile.
+:::

@@ -1,0 +1,4 @@
+- source: project
+  netlify:
+    - id: 9e76c0d2-8994-40ea-97aa-dc4da9ebadf9
+      url: https://dazzling-croissant-8b63c6.netlify.app

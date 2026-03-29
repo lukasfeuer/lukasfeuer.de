@@ -1,0 +1,28 @@
+---
+#title: "Lukas Feuer"
+about:
+  template: jolla
+  image: LukasMitZeitung.png
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/lukas-feuer-1abb6b19b
+    - icon: github
+      text: Github
+      href: https://github.com/lukasfeuer
+sidebar: false
+---
+
+Hi, my name is Lukas Feuer. I am a Data Analyst based in Hannover (Germany). I studied Psychology in Hamburg and Hildesheim with an additional focus on statistics and research. For my projects, I primarily work with R and Python but I am also very passionate about learning new technologies for analytics and automation.
+
+## Education
+
+University of Hildesheim | M.Sc. in Psychology | Oct 2018 - Feb 2021
+
+MSH Medical School Hamburg | B.Sc. in Psychology | Oct 2016 - Feb 2018
+
+## Experience
+
+Continental | Specialist Analytics & Reporting | March 2026 - present
+
+[see more...](/experience.qmd)

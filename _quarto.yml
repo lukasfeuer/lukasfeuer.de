@@ -1,0 +1,37 @@
+project:
+  type: website
+
+website:
+  title: "lukas feuer"
+  favicon: img/fav.png
+  navbar:
+    logo: psi.png
+    search: true
+    right:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+      - href: experience.qmd
+        text: Experience
+  page-footer:
+      left: |
+        {{< fa regular copyright >}} Lukas Feuer, 2026<br>
+        All content licensed under {{< fa brands creative-commons >}}
+      right: |
+        Opinions are my own and do not represent my employer
+    
+
+format:
+  html:
+    theme: 
+      - simplex #lux, litera, simplex
+      - styles.scss
+    mainfont: Zain
+    #  - brand
+    #css: styles.css
+    toc: true
+
+
+
+

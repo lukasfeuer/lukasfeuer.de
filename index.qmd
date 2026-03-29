@@ -1,0 +1,28 @@
+---
+#title: "lukasfeuer.de"
+image: img/feuer2.png
+toc: false
+about:
+  template: jolla 
+  image-shape: round
+  image-width: 17em
+  links: # create buttons
+    - text: About
+      href: /about.html
+      #target: _blank # opens link in a new browser tab
+    - text: Experience
+      href: /experience.html
+    - text: What I Do
+      href: /wid.html
+---
+
+<style>
+  body {
+  background-image: url("");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+  
+</style>
+
+### Nothing without Labour

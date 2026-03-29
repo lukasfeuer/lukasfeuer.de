@@ -1,0 +1,58 @@
+[
+  {
+    "objectID": "wid.html",
+    "href": "wid.html",
+    "title": "What I Do",
+    "section": "",
+    "text": "Primarily, I am a HR Data Analyst for a major tire manufacturer in Hannover (Germany). I chose this not-so-obvious path (for a psychologist) because of my passion for data analytics, visualization and statistics. Working in a HR department, my background as a Psychologist is helping me there as well.\nIn my free time, when I am not gardening or woodworking, I try to learn more about bayesian statistical methods and how to use them for causal inference. I have to thank Richard McElreath for his continuing work as an educator in that area since without him I would not know how to even approach a topic as complicated as that.\nI am always looking out for projects to support my local community and other good causes in general. If you happen to know someone who needs help in making sense of some data - feel free to contact me."
+  },
+  {
+    "objectID": "experience.html",
+    "href": "experience.html",
+    "title": "Continental",
+    "section": "",
+    "text": "Continental\nContinental is a leading tire manufacturer and industry specialist that develops and produces sustainable, safe and convenient solutions for automotive manufacturers as well as industrial and end customers worldwide.\n\nSpecialist Analytics & Reporting\nMar 2026 - present | Hannover\n\nDept.: HR Services | HR Technology & Data Governance\nReporting of key HR-KPIs\nAnalysis of HR-data\nProcess Automation\n\n\n\nTeam Lead - CRM, Data & Pricing DACH\nFeb 2023 - Feb 2026 | Hannover\n\nDept.: Vergölst GmbH & BestDrive by Continental\nCoordination and project management\nAlignment of team activities & capacities with strategic goals of department\nUnifying and coordination of pricing processes in the DACH region\nModernization & Automation of (data) flows and processes\n\n\n\nCRM-Manager & Data Analyst\nJun 2022 - Jan 2023 | Hannover\n\nDept.: Vergölst GmbH & BestDrive by Continental\nResponsible for CRM and marketing analytics for the DACH countries\nAnalysis of customer data quality and development of methods for refinement\nSelection of audiences for marketing activities\nMeasurement of marketing campaign success\nDevelopment of Power BI reports\n\n\n\nScholarship\nOct 2020 - Mar 2021 | Hannover\n\nDept.: Recruiting Center Germany | Special Operations\nEarned a scholarship for the execution of a self-initiated project\nManagement of a project for the development, implementation and evaluation of a instrument for measuring applicant reactions\nExtensive statistical analysis in R and preparation of a master’s thesis\n\n\n\nWorking Student\nOct 2019 - Sep 2020 | Hannover\n\nDept.: Taltent Management & Organizational Development(TMOD) | Executives Diagnostics\nOrganization of the Development Center for Senior Executive Potentials\nResearch and evaluation of personnel selection processes\nStatistical analysis of test data in R\nBuild an intranet community for HR diagnostics topics\n\n\n\nInternship\nFeb 2019 - Sep 2019 | Hannover\n\nDept.: Recruiting Center Germany | Special Operations\nPlanning and organization of trainings\nStatistical analysis of various HR data in R\nScientific research on recruiting topics\nDevelopment of personnel selection tools\n\n\n\n\n\n\nOmicom Media Group Germany (OMG)\nOMG is one of the world’s largest media agency networks. The company applies evidence and data-driven insights to drive performance and growth. I worked for the agencies annalect and bynd consulting with a focus on Media-Mix-Modeling.\n\nJunior Consultant (bynd GmbH)\nMay 2021 - May 2022 | Hamburg\n\nCollection and processing of complex, heterogeneous data sets Statistical analysis of retrodictive effects and computation of predictive models\nDevelopment of apps and dashboards with R Shiny\nReporting with R-Markdown\nAutomation of analysis processes along the entire value chain\nCommunication of recommendations in direct exchange with customers\n\n\n\nWorking Student (annalect)\nAug 2016 - Apr 2017 | Hamburg\n\nStatistical modeling and time series analysis of marketing data in Eviews and Excel\nCustomization of statistical models and presentation in PowerPoint\n\n\n\n\n\n\nUniversity Medical Center Hamburg-Eppendorf (UKE)\nUKE is the teaching hospital of the University of Hamburg and the largest hospital in Hamburg.\n\nWorking Student\nOct 2017 - Feb 2018 | Hamburg\n\nStudent assistant at the institute and the polyclinic for psychosomatic medicine and psychotherapy (research group ‘rare diseases’)\nScientific research\nLiterature and data management\nSupport of organizational processes\n\n\n\nResearch Intern\nApr 2017 - Sep 2017 | Hamburg\n\nInternship (20 weeks) at the institute and the polyclinic for psychosomatic medicine and psychotherapy\nQualitative analyses\nSupport in organizing and conducting an RCT study\n\n\n\n\n\n\n\n\n\nTipNote\n\n\n\nFor a purely chronologic CV, please see my LinkedIn profile."
+  },
+  {
+    "objectID": "blood/blood.html",
+    "href": "blood/blood.html",
+    "title": "Making a simple adaptive Flexdashboard",
+    "section": "",
+    "text": "This short post documents how some time ago I made a flexdashboard to easily monitor blood examination results over time and make them more comparable for the patient; for example as part of a patient empowerment initiative (1Reichardt & Gastmeier, 2013). While the dashboard itself is nothing special I think it might be interesting to other data scientists how I realized the tabset feature, which automatically adjusts the number of tab-panels and plots to the number of variables in the data.\n→ View the full-screen flexdashboard (tabset is not displayed on mobile)\nYou can find the code for the dashboard above at my GitHub. A great advantage of this approach is that I didn’t have to write the code for every tab separately (don’t repeat yourself), which also would have made the application much less flexible in case the number of variables in the data changes.\nAs you can see below, for the main piece of work for the responsive tabset I was inspired by a post similar to that of Danton Noriega but unfortunately I can’t find the post I originally build upon anymore. An important addition from my side however was {r, results='asis', echo = FALSE} inside of a2 &lt;- knitr::knit_expand([...]) instead of just {r} (see line 33 below). For me at least this was necessary for the tabset to render as intended in the specific configuration I put it in the UI. This took me some time to figure out which is one of the reasons I wrote this post; as a reminder to myself.\nYou can also see that I build a function to create the ggplots and directly called this function in the iteratively build code chunks. I think however, that the approach by Danton Noriega is more elegant and possibly faster. Looking back at my post now about one year later, I think I would do it the same way he did if I had to rewrite the dashboard. Apart from that today I would make much more use of the tidyverse in general.\nAnother feature that I’d like to point out is the table (formattable) on the right. It shows the results of the latest blood examination entry. It also calculates the difference (Diff) to the entry before that and displays rising values with a green arrow and declining values with a red arrow."
+  },
+  {
+    "objectID": "blood/blood.html#footnotes",
+    "href": "blood/blood.html#footnotes",
+    "title": "Making a simple adaptive Flexdashboard",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nReichardt, C., & Gastmeier, P. (2013). Patienten-Empowerment. Radiopraxis, 6(04), 223-230.↩︎"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "lukas feuer",
+    "section": "",
+    "text": "Nothing without Labour"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "lukas feuer",
+    "section": "",
+    "text": "Hi, my name is Lukas Feuer. I am a Data Analyst based in Hannover (Germany). I studied Psychology in Hamburg and Hildesheim with an additional focus on statistics and research. For my projects, I primarily work with R and Python but I am also very passionate about learning new technologies for analytics and automation."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "lukas feuer",
+    "section": "Education",
+    "text": "Education\nUniversity of Hildesheim | M.Sc. in Psychology | Oct 2018 - Feb 2021\nMSH Medical School Hamburg | B.Sc. in Psychology | Oct 2016 - Feb 2018"
+  },
+  {
+    "objectID": "about.html#experience",
+    "href": "about.html#experience",
+    "title": "lukas feuer",
+    "section": "Experience",
+    "text": "Experience\nContinental | Specialist Analytics & Reporting | March 2026 - present\nsee more…"
+  }
+]

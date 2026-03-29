@@ -1,0 +1,57 @@
+/*-- scss:defaults --*/
+
+// Import Font
+// Bodoni Moda
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&display=swap');
+$bodoni: "Bodoni Moda", serif;
+
+//  Zain
+@import url('https://fonts.googleapis.com/css2?family=Zain:ital,wght@0,200;0,300;0,400;0,700;0,800;0,900;1,300;1,400&display=swap');
+// Pompiere
+@import url('https://fonts.googleapis.com/css2?family=Pompiere&display=swap');
+// Cormorant
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&display=swap');
+// Doto
+@import url('https://fonts.googleapis.com/css2?family=Doto:wght@100..900&display=swap');
+
+
+// Colors
+$very-dark-green: #1c231f;
+$dark-green: #384B41;
+$light-green: #B1E6CB;
+$cream: #FDFBF7;
+$gray: #9BB0A5;
+$blue-light: #9BCCEF;
+$blue-darker: #6F95B2;
+
+// Base document colors
+$navbar-bg: rgb(233, 233, 233); // navbar
+//$navbar-fg: $dark-green; // navbar foreground elements
+//$navbar-hl: $purple; // highlight color when hovering over navbar links
+$body-bg: $cream; // page background 
+//$body-color: $gray; // page text 
+//$footer-bg: $cream; // footer 
+//$link-color: $purple; // hyperlinks 
+
+
+/*-- scss:rules --*/
+
+h1, h2 {
+  letter-spacing: 1px;
+  font-weight: 600; // Google fonts tells you which weights your chosen font family allows for!
+  //color: $dark-green;
+}
+
+h3, h4, h5, h6 {
+  letter-spacing: 0.5px;
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: $bodoni;
+}
+
+.navbar-brand img { 
+  max-height: 50px;
+  width: auto;
+}
