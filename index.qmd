@@ -1,6 +1,6 @@
 ---
 #title: "lukasfeuer.de"
-image: img/feuer2.png
+image: img/feuer.png
 toc: false
 about:
   template: jolla 
@@ -25,4 +25,4 @@ about:
   
 </style>
 
-### Nothing without Labour
+<p id="title-slogan"> Nothing without Labour </p>

@@ -27,7 +27,7 @@ format:
     theme: 
       - simplex #lux, litera, simplex
       - styles.scss
-    mainfont: Zain
+    mainfont: "Fira Sans"
     #  - brand
     #css: styles.css
     toc: true
